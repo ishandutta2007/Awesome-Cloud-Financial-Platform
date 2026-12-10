@@ -166,7 +166,18 @@ Below is a detailed comparison of commercial Cloud Financial Platforms across SM
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Financial-Platform&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Financial-Platform&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Financial-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Financial-Platform&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Financial Platform**! If you find this directory helpful, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite Cloud Financial Platform or open-source ledger
+- 📢 **Sharing** it with your finance, engineering, or FinTech community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance
 
 ---
 
