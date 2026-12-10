@@ -1,77 +1,151 @@
 # Awesome-Cloud-Financial-Platform
 
-# Top Cloud Financial Platform Tools Ecosystem
-
-<p align="center">
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-  <img src="https://shields.io" alt="Stars"/>
-  <img src="https://shields.io" alt="Forks"/>
-  <img src="https://shields.io" alt="Issues"/>
-  <img src="https://shields.io" alt="License"/>
-  <img src="https://shields.io" alt="PRs Welcome"/>
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-</p>
-
----
-
-# 🚀 Awesome Cloud Financial Platform
-
-> 🌟 A curated directory of leading Cloud Financial Platforms, multi-entity accounting & ERP financial suites, and open-source Enterprise Resource Planning (`Odoo`, `ERPNext`, `Dolibarr`, `iDempiere`, `Tryton`), double-entry accounting (`Akaunting`, `Bigcapital`, `GnuCash`), and programmable financial ledger (`Formance`, `TigerBeetle`, `Apache Fineract`) repositories.
-
----
-
-## 📌 Overview
-
-Modern **Cloud Financial Platforms** serve as the central nervous system for corporate finance—uniting **multi-entity General Ledger & statutory reporting**, **automated bank reconciliation**, **Order-to-Cash (O2C) & Procure-to-Pay (P2P) workflows**, **FP&A budgeting**, and **global tax/e-invoicing compliance** in a unified cloud environment.
-
-This repository tracks the modern Cloud Financial Platform landscape across two distinct layers:
-- ☁️ **SaaS / Hosted Platforms**: Commercial cloud financial platforms spanning SMB, mid-market, and enterprise organizations (e.g., Microsoft Dynamics 365 Business Central, Oracle NetSuite, SAP Business One, Intuit QuickBooks Online, Workday, Sage Cloud Platform, Xero, Odoo Enterprise, Acumatica, Unit4).
-- 🛠️ **Open-Source GitHub Projects**: Self-hosted modular ERPs & financial cores (`Odoo Community`, `ERPNext`, `Dolibarr`, `iDempiere`, `Apache OFBiz`, `Tryton`), SME cloud accounting suites (`Akaunting`, `Bigcapital`, `Frappe Books`), programmable/distributed ledgers (`Formance Ledger`, `TigerBeetle`, `Apache Fineract`, `Medici`), and plain-text accounting engines (`Beancount`, `hledger`, `Fava`).
-
----
-
-## 📑 Table of Contents
-
-- [💡 Core Cloud Financial Platform Concepts](#-core-cloud-financial-platform-concepts)
-- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
-- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
-- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
-  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
-- [📈 Star History](#-star-history)
-- [💖 Support](#-support)
-- [🤝 How to Contribute](#-how-to-contribute)
-- [⚖️ Disclaimer](#️-disclaimer)
-
----
-
-## 💡 Core Cloud Financial Platform Concepts
-
-| Concept / Pillar | Full Form / Mechanism | Primary Focus |
-|:---|:---|:---|
-| **Multi-Entity General Ledger & Close** | Intercompany Eliminations, Multi-Currency & GAAP/IFRS Books | 🏛️ Automating subsidiary consolidations, dimensional P&L reporting, and continuous month-end financial close. |
-| **Connected Banking & O2C / P2P** | Open Banking Feeds, Automated Invoicing & Vendor Bill Pay | 🔄 Synchronizing real-time bank transactions with customer receivables, supplier payables, and payment rails. |
-| **Statutory Tax & E-Invoicing Compliance** | GST, VAT, MTD, Peppol & SAF-T Audit Trails | 🌍 Enforcing localized tax calculations, electronic invoice exchange, and immutable audit logs across jurisdictions. |
-
----
-
-## 📊 Sector Overview & Market Dynamics
-
-> The global Cloud Financial Platform and ERP financial software market exceeds **$52 billion+** in 2026 and is projected to surpass **$108 billion by 2033** (**10.8%+ CAGR**), driven by multi-entity cloud migrations, AI-assisted reconciliation, and mandatory global e-invoicing rollouts. Enterprise and mid-market leaders (**Microsoft Dynamics 365**, **Oracle NetSuite**, **SAP Business One**, **Workday**, **Sage Cloud Platform**, **Acumatica**, **Unit4**) alongside global SMB platforms (**QuickBooks Online**, **Xero**, **Odoo**) anchor commercial adoption, while open-source platforms (**Odoo**, **ERPNext**, **Akaunting**, **Formance**, **TigerBeetle**, **Apache Fineract**) empower organizations to own an extensible, vendor-neutral financial stack.
-
----
-
-## ☁️ SaaS / Hosted Platforms
-
-Below is a detailed comparison of commercial Cloud Financial Platforms across SMB, mid-market, and enterprise segments. Platforms are **sorted by size (market cap/valuation/parent scale, descending)**:
-
-| Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Core Financial & Platform Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
-|:---|:---|:---|:---|:---|:---|
-| **[Microsoft Dynamics 365 Business Central](https://microsoft.com)** | **~$3T+ Parent Market Cap** (NASDAQ: MSFT) | 🔷 All-in-one mid-market cloud financial & ERP platform deeply integrated with Microsoft 365, Power BI, and Copilot AI. | Multi-company GL, AP/AR, bank reconciliation, supply chain, project accounting | **$70/user/month** (Essentials; **$100/user/month** Premium; Team Member **$8/user/mo**) | **No permanent free tier**; **30-day free trial** with interactive sample company |
-| **[Oracle NetSuite](https://netsuite.com)** | **~$400B+ Parent Market Cap** (NYSE: ORCL; 43,000+ customers) | 🏛️ Flagship cloud financial and ERP platform for high-growth and multi-subsidiary organizations with OneWorld consolidation. | Multi-book GL, intercompany eliminations, ASC 606 revenue recognition, SuiteBilling | **Quote-based** (Starts ~$999/mo base platform + ~$99–$129/user/mo + implementation) | **No permanent free tier**; tailored enterprise product tour & solution consultation |
-| **[SAP Business One (Cloud)](https://sap.com)** | **~$250B+ Market Cap** (NYSE: SAP; 75,000+ SMB/mid-market customers) | 🏢 Proven cloud financial management and ERP platform tailored for growing SMEs and subsidiaries of global enterprises. | Financial accounting, banking & reconciliation, purchasing, inventory, production, reporting | **Quote-based** (Starts around **~$90–$140+/user/month** hosted via SAP cloud partners) | **No permanent free tier**; **30-day guided cloud trial** & partner-led sandbox demo |
-| **[Intuit QuickBooks Online](https://intuit.com)** | **~$175B+ Parent Market Cap** (NASDAQ: INTU) | 📗 Leading SMB cloud financial and accounting platform with automated bank feeds, invoicing, payroll, and cash flow forecasting. | Double-entry GL, AP/AR, inventory tracking, Class/Location reporting, 1099s | **$35/month** (Simple Start; $65 Essentials; $99 Plus; $235 Advanced) | **No permanent free tier**; **30-day free trial** (or promotional discount for first 3 months) |
-| **[Workday](https://workday.com)** | **~$65B–$75B+ Public Market Cap** (NASDAQ: WDAY) | ☀️ Unified enterprise cloud financial, HCM, and Adaptive Planning platform powered by a single dimensional data core. | Multi-dimensional worktags, continuous accounting, global tax, FP&A planning | **Quote-based** (Annual enterprise subscription priced by organization headcount & modules) | **No permanent free tier**; interactive quick-demos and custom enterprise business-case review |
-| **[Sage Cloud Platform (Intacct & Accounting)](https://sage.com)** | **~$13B+ Market Cap** (FTSE 100 public parent, Sage Group) | 📊 Cloud financial management platform scaling from SMB bookkeeping (Sage Accounting) to multi-entity dimensional ERP (Sage Intacct). | Multi-entity consolidation, dimensional GL, Sage Network AI AP/AR, ASC 606 contracts | **$10–$25/month** (Sage Accounting SMB; Sage Intacct starts ~$9,000–$15,000+/yr) | **No permanent free tier**; **30-day free trial** on Sage Accounting & guided Intacct demo |
-| **[Xero](https://xero.com)** | **~$16B+ AUD Market Cap** (ASX: XRO; 4.2M+ subscribers) | 🌏 Global cloud financial and accounting platform built for small businesses and advisors with 1,000+ ecosystem app integrations. | Real-time bank feeds, multi-currency, bills/expenses, inventory, project tracking, VAT/GST | **$20/month** (Early plan; $47 Growing; $80 Established) | **No permanent free tier**; **30-day free trial** with full access to demo company |
+## Top Cloud Financial Platform Tools Ecosystem
+
+
+
+<p align="center">
+
+  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+
+  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+
+  <img src="https://shields.io" alt="Stars"/>
+
+  <img src="https://shields.io" alt="Forks"/>
+
+  <img src="https://shields.io" alt="Issues"/>
+
+  <img src="https://shields.io" alt="License"/>
+
+  <img src="https://shields.io" alt="PRs Welcome"/>
+
+  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+
+</p>
+
+
+
+---
+
+
+
+# 🚀 Awesome Cloud Financial Platform
+
+
+
+> 🌟 A curated directory of leading Cloud Financial Platforms, multi-entity accounting & ERP financial suites, and open-source Enterprise Resource Planning (`Odoo`, `ERPNext`, `Dolibarr`, `iDempiere`, `Tryton`), double-entry accounting (`Akaunting`, `Bigcapital`, `GnuCash`), and programmable financial ledger (`Formance`, `TigerBeetle`, `Apache Fineract`) repositories.
+
+
+
+---
+
+
+
+## 📌 Overview
+
+
+
+Modern **Cloud Financial Platforms** serve as the central nervous system for corporate finance—uniting **multi-entity General Ledger & statutory reporting**, **automated bank reconciliation**, **Order-to-Cash (O2C) & Procure-to-Pay (P2P) workflows**, **FP&A budgeting**, and **global tax/e-invoicing compliance** in a unified cloud environment.
+
+
+
+This repository tracks the modern Cloud Financial Platform landscape across two distinct layers:
+
+- ☁️ **SaaS / Hosted Platforms**: Commercial cloud financial platforms spanning SMB, mid-market, and enterprise organizations (e.g., Microsoft Dynamics 365 Business Central, Oracle NetSuite, SAP Business One, Intuit QuickBooks Online, Workday, Sage Cloud Platform, Xero, Odoo Enterprise, Acumatica, Unit4).
+
+- 🛠️ **Open-Source GitHub Projects**: Self-hosted modular ERPs & financial cores (`Odoo Community`, `ERPNext`, `Dolibarr`, `iDempiere`, `Apache OFBiz`, `Tryton`), SME cloud accounting suites (`Akaunting`, `Bigcapital`, `Frappe Books`), programmable/distributed ledgers (`Formance Ledger`, `TigerBeetle`, `Apache Fineract`, `Medici`), and plain-text accounting engines (`Beancount`, `hledger`, `Fava`).
+
+
+
+---
+
+
+
+## 📑 Table of Contents
+
+
+
+- [💡 Core Cloud Financial Platform Concepts](#-core-cloud-financial-platform-concepts)
+
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+
+  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
+
+- [📈 Star History](#-star-history)
+
+- [💖 Support](#-support)
+
+- [🤝 How to Contribute](#-how-to-contribute)
+
+- [⚖️ Disclaimer](#️-disclaimer)
+
+
+
+---
+
+
+
+## 💡 Core Cloud Financial Platform Concepts
+
+
+
+| Concept / Pillar | Full Form / Mechanism | Primary Focus |
+
+|:---|:---|:---|
+
+| **Multi-Entity General Ledger & Close** | Intercompany Eliminations, Multi-Currency & GAAP/IFRS Books | 🏛️ Automating subsidiary consolidations, dimensional P&L reporting, and continuous month-end financial close. |
+
+| **Connected Banking & O2C / P2P** | Open Banking Feeds, Automated Invoicing & Vendor Bill Pay | 🔄 Synchronizing real-time bank transactions with customer receivables, supplier payables, and payment rails. |
+
+| **Statutory Tax & E-Invoicing Compliance** | GST, VAT, MTD, Peppol & SAF-T Audit Trails | 🌍 Enforcing localized tax calculations, electronic invoice exchange, and immutable audit logs across jurisdictions. |
+
+
+
+---
+
+
+
+## 📊 Sector Overview & Market Dynamics
+
+
+
+> The global Cloud Financial Platform and ERP financial software market exceeds **$52 billion+** in 2026 and is projected to surpass **$108 billion by 2033** (**10.8%+ CAGR**), driven by multi-entity cloud migrations, AI-assisted reconciliation, and mandatory global e-invoicing rollouts. Enterprise and mid-market leaders (**Microsoft Dynamics 365**, **Oracle NetSuite**, **SAP Business One**, **Workday**, **Sage Cloud Platform**, **Acumatica**, **Unit4**) alongside global SMB platforms (**QuickBooks Online**, **Xero**, **Odoo**) anchor commercial adoption, while open-source platforms (**Odoo**, **ERPNext**, **Akaunting**, **Formance**, **TigerBeetle**, **Apache Fineract**) empower organizations to own an extensible, vendor-neutral financial stack.
+
+
+
+---
+
+
+
+## ☁️ SaaS / Hosted Platforms
+
+
+
+Below is a detailed comparison of commercial Cloud Financial Platforms across SMB, mid-market, and enterprise segments. Platforms are **sorted by size (market cap/valuation/parent scale, descending)**:
+
+
+
+| Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Core Financial & Platform Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
+
+|:---|:---|:---|:---|:---|:---|
+
+| **[Microsoft Dynamics 365 Business Central](https://microsoft.com)** | **~$3T+ Parent Market Cap** (NASDAQ: MSFT) | 🔷 All-in-one mid-market cloud financial & ERP platform deeply integrated with Microsoft 365, Power BI, and Copilot AI. | Multi-company GL, AP/AR, bank reconciliation, supply chain, project accounting | **$70/user/month** (Essentials; **$100/user/month** Premium; Team Member **$8/user/mo**) | **No permanent free tier**; **30-day free trial** with interactive sample company |
+
+| **[Oracle NetSuite](https://netsuite.com)** | **~$400B+ Parent Market Cap** (NYSE: ORCL; 43,000+ customers) | 🏛️ Flagship cloud financial and ERP platform for high-growth and multi-subsidiary organizations with OneWorld consolidation. | Multi-book GL, intercompany eliminations, ASC 606 revenue recognition, SuiteBilling | **Quote-based** (Starts ~$999/mo base platform + ~$99–$129/user/mo + implementation) | **No permanent free tier**; tailored enterprise product tour & solution consultation |
+
+| **[SAP Business One (Cloud)](https://sap.com)** | **~$250B+ Market Cap** (NYSE: SAP; 75,000+ SMB/mid-market customers) | 🏢 Proven cloud financial management and ERP platform tailored for growing SMEs and subsidiaries of global enterprises. | Financial accounting, banking & reconciliation, purchasing, inventory, production, reporting | **Quote-based** (Starts around **~$90–$140+/user/month** hosted via SAP cloud partners) | **No permanent free tier**; **30-day guided cloud trial** & partner-led sandbox demo |
+
+| **[Intuit QuickBooks Online](https://intuit.com)** | **~$175B+ Parent Market Cap** (NASDAQ: INTU) | 📗 Leading SMB cloud financial and accounting platform with automated bank feeds, invoicing, payroll, and cash flow forecasting. | Double-entry GL, AP/AR, inventory tracking, Class/Location reporting, 1099s | **$35/month** (Simple Start; $65 Essentials; $99 Plus; $235 Advanced) | **No permanent free tier**; **30-day free trial** (or promotional discount for first 3 months) |
+
+| **[Workday](https://workday.com)** | **~$65B–$75B+ Public Market Cap** (NASDAQ: WDAY) | ☀️ Unified enterprise cloud financial, HCM, and Adaptive Planning platform powered by a single dimensional data core. | Multi-dimensional worktags, continuous accounting, global tax, FP&A planning | **Quote-based** (Annual enterprise subscription priced by organization headcount & modules) | **No permanent free tier**; interactive quick-demos and custom enterprise business-case review |
+
+| **[Sage Cloud Platform (Intacct & Accounting)](https://sage.com)** | **~$13B+ Market Cap** (FTSE 100 public parent, Sage Group) | 📊 Cloud financial management platform scaling from SMB bookkeeping (Sage Accounting) to multi-entity dimensional ERP (Sage Intacct). | Multi-entity consolidation, dimensional GL, Sage Network AI AP/AR, ASC 606 contracts | **$10–$25/month** (Sage Accounting SMB; Sage Intacct starts ~$9,000–$15,000+/yr) | **No permanent free tier**; **30-day free trial** on Sage Accounting & guided Intacct demo |
+
+| **[Xero](https://xero.com)** | **~$16B+ AUD Market Cap** (ASX: XRO; 4.2M+ subscribers) | 🌏 Global cloud financial and accounting platform built for small businesses and advisors with 1,000+ ecosystem app integrations. | Real-time bank feeds, multi-currency, bills/expenses, inventory, project tracking, VAT/GST | **$20/month** (Early plan; $47 Growing; $80 Established) | **No permanent free tier**; **30-day free trial** with full access to demo company |
+
 | **[Odoo Enterprise (Hosted)](https://odoo.com)** | **~$5.4B+ Valuation** (€5B+ valuation; Summit Partners / General Atlantic) | 🟣 Modular open-core business and financial suite uniting AI-powered accounting, invoicing, expenses, CRM, inventory, and MRP. | Full double-entry accounting, automated bank sync, localized tax packages, studio builder | **$24.90/user/month** (Standard all-apps plan; **$37.40/user/month** Custom, billed annually) | **Permanent Free Tier**: **One App Free** forever (unlimited users on 1 hosted app) + **15-day trial** |
