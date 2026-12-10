@@ -114,7 +114,7 @@ This repository tracks the modern Cloud Financial Platform landscape across two 
 
 
 
-> The global Cloud Financial Platform and ERP financial software market exceeds **$52 billion+** in 2026 and is projected to surpass **$108 billion by 2033** (**10.8%+ CAGR**), driven by multi-entity cloud migrations, AI-assisted reconciliation, and mandatory global e-invoicing rollouts. Enterprise and mid-market leaders (**Microsoft Dynamics 365**, **Oracle NetSuite**, **SAP Business One**, **Workday**, **Sage Cloud Platform**, **Acumatica**, **Unit4**) alongside global SMB platforms (**QuickBooks Online**, **Xero**, **Odoo**) anchor commercial adoption, while open-source platforms (**Odoo**, **ERPNext**, **Akaunting**, **Formance**, **TigerBeetle**, **Apache Fineract**) empower organizations to own an extensible, vendor-neutral financial stack.
+> The global Cloud Financial Platform and ERP financial software market exceeds **$52 billion+** in 2026 and is projected to surpass **$108 billion by 2033** (**10.8%+ CAGR**), driven by multi-entity cloud migrations, AI-assisted reconciliation, and mandatory global e-invoicing rollouts. The sector is **moderately concentrated at the enterprise tier**—anchored by **Microsoft Dynamics 365**, **Oracle NetSuite**, **SAP Business One**, and **Workday**—while **fragmented across SMB and vertical-specific niches** (**QuickBooks Online**, **Xero**, **Sage**, **Odoo**) alongside open-source financial stacks (**ERPNext**, **Akaunting**, **Formance**, **TigerBeetle**, **Apache Fineract**).
 
 
 
@@ -149,3 +149,35 @@ Below is a detailed comparison of commercial Cloud Financial Platforms across SM
 | **[Xero](https://xero.com)** | **~$16B+ AUD Market Cap** (ASX: XRO; 4.2M+ subscribers) | 🌏 Global cloud financial and accounting platform built for small businesses and advisors with 1,000+ ecosystem app integrations. | Real-time bank feeds, multi-currency, bills/expenses, inventory, project tracking, VAT/GST | **$20/month** (Early plan; $47 Growing; $80 Established) | **No permanent free tier**; **30-day free trial** with full access to demo company |
 
 | **[Odoo Enterprise (Hosted)](https://odoo.com)** | **~$5.4B+ Valuation** (€5B+ valuation; Summit Partners / General Atlantic) | 🟣 Modular open-core business and financial suite uniting AI-powered accounting, invoicing, expenses, CRM, inventory, and MRP. | Full double-entry accounting, automated bank sync, localized tax packages, studio builder | **$24.90/user/month** (Standard all-apps plan; **$37.40/user/month** Custom, billed annually) | **Permanent Free Tier**: **One App Free** forever (unlimited users on 1 hosted app) + **15-day trial** |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | GitHub Stars | Category | Core Financial & Platform Capabilities |
+|:---|:---|:---|:---|
+| **[odoo/odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Modular ERP & Accounting | Full double-entry accounting, multi-company consolidation, invoicing, expenses, and localized tax packages. |
+| **[frappe/erpnext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Cloud-Native Open-Source ERP | Multi-currency general ledger, AP/AR, asset management, budgeting, and automated bank reconciliation. |
+| **[tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)** | [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | Distributed Financial Ledger | High-throughput, strict-serializability double-entry accounting database built for mission-critical ledgers. |
+| **[akaunting/akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | SME Cloud Accounting | Self-hosted online accounting with invoicing, expense tracking, client portal, and multi-currency support. |
+| **[Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)** | [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) | SMB ERP & CRM | Modular PHP/SQL suite covering double-entry bookkeeping, bank reconciliation, invoices, and vendor bills. |
+| **[gnucash/gnucash](https://github.com/gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/gnucash/gnucash?style=social&color=white)](https://github.com/gnucash/gnucash/stargazers) | Double-Entry Accounting | Cross-platform double-entry financial accounting with scheduled transactions, OFX/QIF import, and reporting. |
+| **[formancehq/ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Programmable Financial Ledger | Immutable, event-sourced ledger engine with Numscript DSL for complex multi-party money movement. |
+| **[frappe/books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | Desktop & SME Bookkeeping | Local-first double-entry bookkeeping with invoicing, financial statements, and SQLite storage. |
+| **[beancount/beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Plain-Text Accounting | Double-entry bookkeeping from text files with strict balance assertions and programmable Python reporting. |
+| **[apache/fineract](https://github.com/apache/fineract)** | [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) | Core Banking & Ledger | Enterprise-grade core banking platform supporting multi-currency ledgers, loans, savings, and API-first integration. |
+| **[bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | Core Accounting & Reporting | Modern open-source accounting platform with automated bank feeds, journal entries, and real-time financial reports. |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Feel free to open a pull request to add a new Cloud Financial Platform, update pricing/free-tier details, or add an open-source financial ledger repository.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, market valuations, and free-tier/trial terms are subject to change by respective vendors. Always verify current terms on official vendor websites.
